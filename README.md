@@ -37,6 +37,20 @@ The CLD package can be installed as follows:
 
 ## Installation
 
+The most recent preferred way installing is 
+
+```r
+pak::pkg_install("simazhi/cld/CLD")
+```
+
+Alternatively try
+
+```r
+remotes::install_github("simazhi/cld", subdir = "CLD")
+```
+
+or
+
 ``` r
 devtools::install_github("simazhi/cld/CLD") 
 ```
